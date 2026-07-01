@@ -1,0 +1,33 @@
+/* Tripnesia - Custom CSS
+   All main styles are in layouts/app.blade.php and layouts/admin.blade.php
+   Add any additional global overrides here */
+
+/* Pagination Bootstrap 5 overrides */
+.pagination .page-link {
+    color: var(--yellow-dark, #D97706);
+    border-radius: 8px !important;
+    margin: 0 2px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--yellow, #F59E0B);
+    border-color: var(--yellow, #F59E0B);
+    color: #fff;
+}
+
+.pagination .page-link:hover {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+/* Form control focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: #F59E0B;
+    box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.15);
+}
+
+/* Badge overrides */
+.badge.bg-warning { color: #92400E !important; }
